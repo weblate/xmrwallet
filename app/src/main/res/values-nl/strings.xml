@@ -23,7 +23,7 @@
     <string name="label_send_success">Verzonden</string>
     <string name="label_send_done">Klaar</string>
     <string name="label_receive_info_gen_qr_code">Tik voor QR-code</string>
-    <string name="info_xmrto_enabled">BTC-betaling ingeschakeld. Tik voor meer info.</string>
+    <string name="info_xmrto_enabled">Je kan XMR omzetten naar andere munten, tik voor meer info.</string>
     <string name="info_ledger_enabled">Ledger ingeschakeld. Tik voor meer info.</string>
     <string name="info_xmrto"><![CDATA[
         <b>Je hebt een %1$s-adres ingevoerd.</b><br/>
@@ -99,7 +99,7 @@
     <string name="label_wallet_receive">Ontvangen</string>
     <string name="label_wallet_send">Geven</string>
     <string name="xmr_unconfirmed_amount">+ %1$s %2$s onbevestigd</string>
-    <string name="service_description">monerujo-service</string>
+    <string name="service_description">Wallet is geopend</string>
     <string name="status_synced">Gesynchroniseerd:</string>
     <string name="status_remaining">Blokken te gaan</string>
     <string name="status_syncing">Scannen:</string>
@@ -237,4 +237,37 @@
     <!-- please verify this means "Receiver" or "Recipient" as in "Receiver in the transaction" -->
     <string name="send_address_hint">Ontvanger</string>
     <string name="label_restoreheight">Herstelpunt</string>
+    <string name="menu_delete">Wis</string>
+    <string name="menu_back">Terug</string>
+    <string name="menu_close">Sluiten</string>
+    <string name="menu_cancel">Annuleren</string>
+    <string name="backup_success">Back-up successvol</string>
+    <string name="delete_failed">Wissen mislukt!</string>
+    <string name="send_qr_hint">Scannen</string>
+    <string name="copy_receive_address">Kopieer ontvanger adres</string>
+    <string name="paste_give_address">Plak verzender adres</string>
+    <string name="menu_info">Toon Geheimen!</string>
+    <string name="menu_streetmode">Straatmodus</string>
+    <string name="info_nodes_enabled">Node-o-matiC ingeschakeld, druk voor meer info.</string>
+    <string name="node_height">Laatste blok geüpdatet</string>
+    <string name="label_nodes">Nodes</string>
+    <string name="node_name_hint">Node naam (optioneel)</string>
+    <string name="node_address_hint">Hostnaam of IP</string>
+    <string name="node_port_hint">Poort</string>
+    <string name="node_user_hint">Gebruikersnaam (optioneel)</string>
+    <string name="node_pass_hint">Wachtwoord (Optioneel)</string>
+    <string name="node_host_unresolved">Kan geen verbinding maken met host</string>
+    <string name="node_host_empty">We hebben dit nodig!</string>
+    <string name="node_port_numeric">Moet numeriek zijn</string>
+    <string name="node_port_range">Moet tussen 1-65535 zijn</string>
+    <string name="node_fab_add">Node toevoegen</string>
+    <string name="node_refresh_hint">Druk om te verversen!</string>
+    <string name="node_test_error">CONNECTIE FOUTMELDING %1$d</string>
+    <string name="node_general_error">CONNECTIE FOUTMELDING</string>
+    <string name="node_auth_error">AUTHENTICATIE MISLUKT</string>
+    <string name="node_result_label">Test resultaat:</string>
+    <string name="node_result">Hoogte: %1$s (v%2$d), Ping: %3$.0fms, IP-adres:%4$s</string>
+    <string name="node_testing">IP-adres testen: %1$s …</string>
+    <string name="label_test">Test</string>
+    <string name="street_sweep_amount">ALLES!</string>
 </resources>
