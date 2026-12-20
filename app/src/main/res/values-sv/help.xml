@@ -155,7 +155,9 @@
         <p>Det här är en .onion-nod. För att använda den måste du aktivera Tor-läget genom att trycka på
         ikonen <img src="ic_network_clearnet"/> nära överkanten av sidan med plånbokslistan.</p>
     ]]></string>
-    <string name="help_send"><![CDATA[ <h1>Skicka</h1> <h2>Mottagarens adress</h2>
+    <string name="help_send"><![CDATA[
+        <h1>Skicka</h1>
+        <h2>Mottagarens adress</h2>
         <p>Det här är den offentliga adressen till plånboken du skickar till. Du kan klistra in den från
         urklipp, skanna en QR-kod eller ange den manuellt. Kontrollera den noga så att du inte skickar
         mynt till fel adress. En genomförd överföring går inte att återkalla.</p>
@@ -163,27 +165,21 @@
         <ul>
             <li>ett <a href="https://openalias.org/">OpenAlias</a> för XMR eller BTC</li>
             <li>en annan kryptoadress</li>
-        </u>
+        </ul>
         </p>
         <h2>Växla XMR</h2>
-        <p>Växling till en annan kryptovaluta hanteras av en extern växlingstjänst. Monerujo driver
-        eller är inte knutet till dessa tjänster och kan därför inte hjälpa dig med dem, men ger dig
-        uppgifterna du behöver för att kontakta deras support.</p>
-        <p>Lägg bara till en passande adress eller välj önskat mynt genom att trycka på dess ikon.</p>
-    ]]></string>
+        <p>Växling till en annan kryptovaluta hanteras av en extern växlingstjänst. Monerujo driver inte
+        och är inte knutet till dessa tjänster och kan därför inte hjälpa dig med dem, men ger dig uppgifterna du behöver för att kontakta deras support.</p>
+        <p>Lägg bara till en passande adress eller välj önskat mynt genom att trycka på dess ikon.</p> ]]></string>
     <string name="help_node"><![CDATA[
         <h1>Noder</h1>
         <h2>Kortfattat</h2>
-        <p>Dra nedåt för att uppdatera nodlistan &amp; bokmärk 3&#8211;5 noder så att Monerujo
-        
-        
-        
-        
-        kan välja den bästa åt dig!</p>
+        <p>Dra nedåt för att uppdatera nodlistan &amp; bokmärk 3&#8211;5
+        noder så att Monerujo kan välja den bästa åt dig!</p>
         <h2>Vad är en nod?</h2>
-        <p>Monerujo
-        använder en fjärrnod (ibland även kallad demon) för att kommunicera med
-        Monero-nätverket utan att själv behöva hämta och lagra en kopia av hela blockkedjan.<p>
+        <p>Monerujo använder en fjärrnod (ibland även kallad demon) för att kommunicera med
+        Monero-nätverket utan att själv behöva hämta och
+        lagra en kopia av hela blockkedjan.<p>
         <h2>Nodlistan</h2>
         <p>Om listan är tom kan du lägga till nya noder manuellt eller låta Monerujo
         söka igenom nätverket åt dig. Du kan också göra båda. Läs vidare&#8230;</p>
@@ -200,12 +196,16 @@
         <h2>Lägg till en nod</h2>
         <p>När du trycker på knappen &quot;Lägg till nod&quot; längst ned får du ange nodens
         uppgifter i nästa dialogruta.
-        &quot;Adress&quot; är nodens värdnamn eller IP-adress och är den enda obligatoriska uppgiften.
-        Ange &quot;Port&quot; om noden använder en annan port än standardporten (t.ex. 18089).
+        &quot;Adress&quot; är nodens värdnamn eller IP-adress
+        och är den enda obligatoriska uppgiften.
+        Ange &quot;Port&quot; om noden använder en annan
+        port än standardporten (t.ex. 18089).
         Du kan också ge noden ett namn så att den blir lättare att känna igen senare.
         Vissa noder kräver inloggningsuppgifter. Ange användarnamnet &amp;
-        lösenordet i respektive fält. Nu kan du välja &quot;Testa&quot; för att testa inställningarna.
-        &quot;Testresultat&quot; visar blockhöjden, svarstiden och den faktiska IP-adressen som används.
+        lösenordet i respektive fält. Nu kan du välja
+        &quot;Testa&quot; för att testa inställningarna.
+        &quot;Testresultat&quot; visar blockhöjden, svarstiden
+        och den faktiska IP-adressen som används.
         Resultatet kan också bli ett fel, vanligtvis för att värdnamnet inte går att nå inom
         rimlig tid eller för att inloggningsuppgifterna är felaktiga.
         Eller så pekar kombinationen av värdnamn och port inte på en riktig Monero-nod!
