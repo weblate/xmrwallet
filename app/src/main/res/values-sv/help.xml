@@ -155,9 +155,7 @@
         <p>Det här är en .onion-nod. För att använda den måste du aktivera Tor-läget genom att trycka på
         ikonen <img src="ic_network_clearnet"/> nära överkanten av sidan med plånbokslistan.</p>
     ]]></string>
-    <string name="help_send"><![CDATA[
-        <h1>Skicka</h1>
-        <h2>Mottagarens adress</h2>
+    <string name="help_send"><![CDATA[ <h1>Skicka</h1> <h2>Mottagarens adress</h2>
         <p>Det här är den offentliga adressen till plånboken du skickar till. Du kan klistra in den från
         urklipp, skanna en QR-kod eller ange den manuellt. Kontrollera den noga så att du inte skickar
         mynt till fel adress. En genomförd överföring går inte att återkalla.</p>
@@ -177,9 +175,14 @@
         <h1>Noder</h1>
         <h2>Kortfattat</h2>
         <p>Dra nedåt för att uppdatera nodlistan &amp; bokmärk 3&#8211;5 noder så att Monerujo
+        
+        
+        
+        
         kan välja den bästa åt dig!</p>
         <h2>Vad är en nod?</h2>
-        <p>Monerujo använder en fjärrnod (ibland även kallad demon) för att kommunicera med
+        <p>Monerujo
+        använder en fjärrnod (ibland även kallad demon) för att kommunicera med
         Monero-nätverket utan att själv behöva hämta och lagra en kopia av hela blockkedjan.<p>
         <h2>Nodlistan</h2>
         <p>Om listan är tom kan du lägga till nya noder manuellt eller låta Monerujo
